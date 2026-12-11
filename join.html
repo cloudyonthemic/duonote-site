@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join on Purrtner</title>
+<style>
+  :root { --paper:#FBF6EC; --ink:#3A3330; --rose:#E0787F; --subtle:#857A72; --card:#FFFFFF; }
+  @media (prefers-color-scheme: dark) { :root { --paper:#22201E; --ink:#F2EBE3; --subtle:#B3A89E; --card:#2E2B28; } }
+  body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.5 -apple-system, system-ui, sans-serif; }
+  main { max-width:440px; margin:0 auto; padding:48px 16px; text-align:center; }
+  h1 { font-size:28px; margin:0 0 8px; }
+  p { color:var(--subtle); margin:0 0 20px; }
+  .code { display:inline-block; background:var(--card); border:2px dashed var(--rose); border-radius:14px;
+          padding:12px 22px; font:600 32px/1 ui-monospace, Menlo, monospace; letter-spacing:6px; margin:8px 0 24px; }
+  a.button { display:block; background:var(--rose); color:#fff; text-decoration:none; font-weight:600;
+             border-radius:999px; padding:14px 20px; margin:0 0 12px; }
+  a.plain { color:var(--rose); }
+  footer { margin-top:40px; font-size:13px; color:var(--subtle); }
+</style>
+</head>
+<body>
+<main>
+  <h1>🐱 You're invited</h1>
+  <p>Your person wants to look after Claudia with you: a shared list, meals at the same table, and a cat you raise together.</p>
+  <div class="code" id="code">······</div>
+  <a class="button" id="open" href="duonote://join">Open Purrtner</a>
+  <p>Don't have Purrtner yet? Get it from the App Store, then tap <strong>I have a code</strong> and type the code above.</p>
+  <footer><a class="plain" href="privacy.html">Privacy</a> · <a class="plain" href="terms.html">Terms</a> · <a class="plain" href="support.html">Support</a></footer>
+</main>
+<script>
+  var code = (new URLSearchParams(location.search).get("code") || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 12);
+  if (code) {
+    document.getElementById("code").textContent = code;
+    document.getElementById("open").href = "duonote://join/" + code;
+  }
+</script>
+</body>
+</html>
