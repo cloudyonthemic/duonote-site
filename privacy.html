@@ -47,10 +47,11 @@
 <section>
   <h2>The short version</h2>
   <ul>
-    <li>There is no Purrtner account and no Purrtner server. We (Ibrahim Haseeb, “we”) never receive what you put in the app.</li>
-    <li>No analytics, no ads, no tracking, no third-party SDKs.</li>
-    <li>Your things are kept on your iPhone and in <strong>your own iCloud</strong>, and shared only with the one partner you invite.</li>
-    <li>Notifications are made on your phone. The camera and microphone are used only while you are using them.</li>
+    <li>Purrtner syncs what you and your partner make through <strong>Google Firebase</strong>, which we (Ibrahim Haseeb, “we”) use as our server. There is no sign-up: the app signs you in anonymously.</li>
+    <li>What you share is readable only by you and the one partner you invite. We don’t look at it, sell it, or use it for anything but running the app.</li>
+    <li>No analytics, no ads, no tracking.</li>
+    <li>The camera and microphone are used only while you are using them.</li>
+    <li>You can delete everything at any time in the app: Us ▸ Settings ▸ Sync ▸ Delete my data.</li>
     <li>Purchases are handled by Apple. We never see your payment details.</li>
   </ul>
 </section>
@@ -65,19 +66,24 @@
     <li>open-when letters, answers to the daily question, visit dates and trip lists;</li>
     <li>Claudia’s life: coins, feeding, petting, the items and rooms you chose.</li>
   </ul>
-  <p>This is kept on your device and synced through Apple’s iCloud (CloudKit) into the private iCloud database of your Apple Account. We have no access to that database: Apple stores it for you under Apple’s own <a href="https://www.apple.com/legal/privacy/">privacy policy</a>.</p>
+  <p>It is kept on your iPhone and synced through Google Firebase (Cloud Firestore), hosted in the European Union. Google processes it for us as a service provider under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase data processing terms</a>.</p>
   <ul>
-    <li><strong>Private lists</strong> stay in a part of your iCloud that is never shared.</li>
-    <li><strong>Shared things</strong> live in the iCloud of the person who sent the invite and are shared with exactly one partner, through Apple’s iCloud sharing. They count against the inviter’s iCloud storage.</li>
-    <li>Text you write (task titles, notes, captions, letters, answers, check-ins) is stored with CloudKit’s end-to-end encryption. Photos and voice notes are encrypted by Apple in transit and on its servers, but are not end-to-end encrypted unless you have turned on Advanced Data Protection for iCloud.</li>
+    <li><strong>Private lists</strong> are stored under your own user and never shared.</li>
+    <li><strong>Shared things</strong> are stored in the shared space of the person who sent the invite, and only the two people in that space can read them. Access is enforced by security rules on the server.</li>
+    <li>Everything is encrypted in transit and at rest by Google. It is not end-to-end encrypted, so it would be technically possible for us to access it; we don’t, except if you ask us to help with a problem or the law requires it.</li>
     <li>The widget gets a small copy (Claudia, the latest meal, the countdown) that stays on your phone.</li>
   </ul>
-  <p>If you use Purrtner without iCloud, everything stays on your iPhone.</p>
 </section>
 
 <section>
   <h2>What we collect</h2>
-  <p><strong>Nothing.</strong> Purrtner has no analytics, advertising or tracking, contains no third-party code that collects data, and doesn’t send your data to us or to anyone other than Apple’s iCloud and the partner you invite. We don’t sell or share data, and we don’t combine it with anything.</p>
+  <p>Only what the app needs to work, linked to your anonymous user id:</p>
+  <ul>
+    <li><strong>User content</strong>: the things listed above, including photos and audio.</li>
+    <li><strong>Name</strong>: the name you type in for your partner to see.</li>
+    <li><strong>Identifiers</strong>: the random user id Firebase gives the app.</li>
+  </ul>
+  <p>We don’t use any of it for advertising or tracking, don’t sell or share it, and don’t combine it with anything else. Google may keep technical logs (such as IP addresses) when the app talks to Firebase, as described in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
   <p class="note">If you choose to share crash reports and diagnostics with app developers in your iPhone’s settings, Apple may pass anonymous crash reports for Purrtner to us. You control that in Settings ▸ Privacy &amp; Security ▸ Analytics &amp; Improvements.</p>
 </section>
 
@@ -93,7 +99,7 @@
 
 <section>
   <h2>Notifications</h2>
-  <p>Claudia’s reminders and the news from your partner (a meal, a nudge, a letter) are local notifications scheduled on your iPhone. We don’t run a notification server. To keep the two phones in step, Apple’s iCloud may wake the app with a silent signal when your partner changes something; that signal carries no content from us.</p>
+  <p>Claudia’s reminders and the news from your partner (a meal, a nudge, a letter) are notifications made on your iPhone, when the app syncs: when you open it, or when iOS lets it refresh in the background. We don’t send push notifications.</p>
 </section>
 
 <section>
@@ -104,15 +110,15 @@
 <section>
   <h2>Your choices and deleting your data</h2>
   <ul>
-    <li><strong>Stop sharing</strong>: in Purrtner, Us ▸ Settings ▸ Partner ▸ Stop sharing (or Leave shared space). The inviter keeps the shared data; the partner’s copy is removed. Letters and voice notes made for that pairing are deleted for both of you.</li>
-    <li><strong>Delete everything</strong>: delete the app, then remove its iCloud data in Settings ▸ [your name] ▸ iCloud ▸ Manage Account Storage (or Manage Storage) ▸ Purrtner ▸ Delete Data.</li>
-    <li>Because we hold no data about you, there is nothing for us to export or delete on our side; if you have questions, write to us.</li>
+    <li><strong>Stop sharing</strong>: in Purrtner, Us ▸ Settings ▸ Partner ▸ Stop sharing (or Leave shared space). The inviter keeps the shared data; the partner’s things are removed from it. Letters and voice notes made for that pairing are deleted for both of you.</li>
+    <li><strong>Delete everything</strong>: Us ▸ Settings ▸ Sync ▸ Delete my data deletes everything you added from our servers and your phone, at once. If you were sharing a space, your partner keeps their own things.</li>
+    <li>Deleting the app alone leaves your data on the server, so you can pick up where you left off. To have it deleted without the app, or to get a copy, write to us.</li>
   </ul>
 </section>
 
 <section>
   <h2>Children</h2>
-  <p>Purrtner is made for couples and is not directed at children under 13. We don’t knowingly collect personal information from children, and we don’t collect personal information from anyone.</p>
+  <p>Purrtner is made for couples and is not directed at children under 13. We don’t knowingly collect personal information from children, and we only collect what the app needs to work, as described above.</p>
 </section>
 
 <section>
